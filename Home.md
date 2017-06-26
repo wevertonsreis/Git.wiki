@@ -31,6 +31,8 @@
 ### Deletando um branch
 Para realizar o delete do branch você não deve estar utilizando ele.
 
+`git branch -d meubranch` 
+
 ### Listando os commits
 
 `git log`
