@@ -20,6 +20,10 @@
 
 `git branch meubranch` 
 
+### Trocando de branch
+
+`git checkout meubranch`
+
 ### Listando os commits
 
 `git log`
