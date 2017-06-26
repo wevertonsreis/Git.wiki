@@ -1,13 +1,12 @@
 `git init`
 
-`git commit -m "MENSAGEM_DO_COMMIT"`
+`git commit -m "Meu primeiro commit"`
 
-git remote add origin "URL"
+`git remote add origin https://github.com/wevertonsreis/Git.git`
 
 ### Enviando os commits para o repositório remoto
 
-git push origin "branch"
-git push origin master
+`git push origin master`
 
 ### Listando os branches
 
