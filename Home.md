@@ -13,6 +13,6 @@ git push origin master
 
 `git branch`
 
-### Listando os branches e ????
+### Listando os branches com os commits associados
 
 `git branch -v` 
