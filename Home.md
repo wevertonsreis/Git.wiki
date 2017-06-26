@@ -2,9 +2,12 @@
 ### Criando um repositório local
 `git init`
 
+### Adicionando um repositório remoto ao seu local
+`git remote add origin https://github.com/wevertonsreis/Git.git`
+
 `git commit -m "Meu primeiro commit"`
 
-`git remote add origin https://github.com/wevertonsreis/Git.git`
+
 
 ### Enviando os commits para o repositório remoto
 
