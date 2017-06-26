@@ -24,6 +24,10 @@
 
 `git checkout meubranch`
 
+### Criando e trocando de branch com um comando
+
+`git checkout -b meusegundobrench` 
+
 ### Listando os commits
 
 `git log`
