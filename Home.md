@@ -15,3 +15,11 @@
 ### Listando os branches com os commits associados
 
 `git branch -v` 
+
+### Listando os commits
+
+`git log`
+
+### listando os commits e seus respectivos pais
+
+`git log --parents`
