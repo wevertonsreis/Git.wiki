@@ -42,6 +42,10 @@ Para realizar o delete do branch você não deve estar utilizando ele.
 
 `git branch -r`
 
+### Listando os branches remotos e locais
+
+`git branch -a`
+
 ### Listando os commits
 
 `git log`
