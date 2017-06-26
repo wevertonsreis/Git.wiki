@@ -28,6 +28,9 @@
 
 `git checkout -b meusegundobrench` 
 
+### Deletando um branch
+Para realizar o delete do branch você não deve estar utilizando ele.
+
 ### Listando os commits
 
 `git log`
