@@ -8,3 +8,7 @@ Enviando os commits para o repositório remoto:
 
 git push origin "branch"
 git push origin master
+
+### Listando os branchs
+
+`git branch`
