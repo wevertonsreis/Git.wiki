@@ -16,6 +16,10 @@
 
 `git branch -v` 
 
+### Criando um branch
+
+`git branch meubranch` 
+
 ### Listando os commits
 
 `git log`
