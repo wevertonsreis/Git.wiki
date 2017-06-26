@@ -6,4 +6,4 @@ git init
 
 git commit -m "em dev"
 
-git remote add origin <URL>
+git remote add origin "URL"
