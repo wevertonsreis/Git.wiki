@@ -12,3 +12,7 @@ git push origin master
 ### Listando os branches
 
 `git branch`
+
+### Listando os branches e ????
+
+`git branch -v` 
