@@ -31,3 +31,9 @@
 ### listando os commits e seus respectivos pais
 
 `git log --parents`
+
+
+### Outras informações
+
+HEAD é um apontador especial que indica qual
+é a branch na qual estamos trabalhando.
