@@ -1,10 +1,6 @@
-Welcome to the Git wiki!
+`git init`
 
-EM DEV !!
-
-git init
-
-git commit -m "em dev"
+`git commit -m "MENSAGEM_DO_COMMIT"`
 
 git remote add origin "URL"
 
