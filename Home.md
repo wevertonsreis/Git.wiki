@@ -1,6 +1,6 @@
 
 ### Criando um repositório local
-`git init`
+git init
 
 ### Adicionando um repositório remoto ao seu local
 
