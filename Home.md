@@ -46,6 +46,10 @@ Para realizar o delete do branch você não deve estar utilizando ele.
 
 `git branch -a`
 
+### Criando o branch remoto
+
+`git push origin meubranch`
+
 ### Listando os commits
 
 `git log`
