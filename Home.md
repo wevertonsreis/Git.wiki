@@ -3,11 +3,10 @@
 `git init`
 
 ### Adicionando um repositório remoto ao seu local
+
 `git remote add origin https://github.com/wevertonsreis/Git.git`
 
 `git commit -m "Meu primeiro commit"`
-
-
 
 ### Enviando os commits para o repositório remoto
 
@@ -37,6 +36,10 @@
 Para realizar o delete do branch você não deve estar utilizando ele.
 
 `git branch -d meubranch` 
+
+### Deletando um branch remoto
+
+`git branch -dr meubranch`
 
 ### Listando os branches remotos
 
